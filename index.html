@@ -1,107 +1,15 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<!doctype html>
+<html lang="ar" dir="rtl" translate="no">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>منصة التوثيق الذكي</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>
-  .card:hover { transform: scale(1.03); }
-  .icon-pulse { animation: pulse 2s infinite; }
-  @keyframes pulse {
-    0% { transform: scale(1); }
-    50% { transform: scale(1.18); }
-    100% { transform: scale(1); }
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>منصة التوثيق الذكي</title>
+  <meta http-equiv="refresh" content="0; url=https://edutechdevsa.github.io/Tawtheeq-Edu/">
+  <link rel="canonical" href="https://edutechdevsa.github.io/Tawtheeq-Edu/">
 </head>
-
-<body class="min-h-screen flex flex-col items-center p-8" style="background:#000; font-family:Tajawal; color:white;">
-
-<!-- الشعار -->
-<div class="flex flex-col items-center mb-10">
-  <div class="rounded-2xl mb-3 shadow-lg flex items-center justify-center" style="width:100px;height:100px;background:linear-gradient(135deg,#cda34b,#b8872f);">
-    <svg width="52" height="52" viewBox="0 0 24 24" fill="none">
-      <rect x="2" y="3" width="14" height="18" rx="2" fill="#0a0a0a" stroke="#ffd880" stroke-width="1.2"></rect>
-      <rect x="5.5" y="6" width="2.5" height="2.5" fill="#ffd880"></rect>
-      <rect x="9.8" y="6" width="2.2" height="2.2" fill="#ffd880"></rect>
-      <rect x="5.5" y="10.2" width="2.2" height="2.2" fill="#ffd880"></rect>
-      <rect x="9.8" y="10.2" width="2.2" height="2.2" fill="#ffd880"></rect>
-    </svg>
-  </div>
-  <h1 class="text-3xl font-bold" style="color:#cda34b;">منصة التوثيق الذكي</h1>
-  <p class="text-sm mt-1 text-gray-300">نظام ذكي لتوثيق البرامج والأنشطة</p>
-</div>
-
-<!-- البطاقات -->
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 w-full max-w-3xl">
-
-  <!-- 1 توثيق تفعيل النشاط -->
-  <a href="https://forms.gle/5WvAJ3Gyw62WoeGw7" class="block transition-transform duration-200 hover:scale-105 active:scale-95">
-    <div class="rounded-3xl p-5 flex justify-between items-center h-20 bg-[#111] border border-white/10">
-      <div class="flex items-center gap-3 text-lg font-semibold text-gray-200">
-        <span class="text-2xl">📝</span>
-        <span>توثيق تفعيل مجالات النشاط (حصص النشاط)</span>
-      </div>
-      <div class="text-gray-400 text-xl">❮</div>
-    </div>
-  </a>
-
-  <!-- 2 توثيق برنامج/نشاط عام -->
-  <a href="https://forms.gle/6h4VsJrhiE5ooypn8" class="block transition-transform duration-200 hover:scale-105 active:scale-95">
-    <div class="rounded-3xl p-5 flex justify-between items-center h-20 bg-[#111] border border-white/10">
-      <div class="flex items-center gap-3 text-lg font-semibold text-gray-200">
-        <span class="text-2xl">📝</span>
-        <span>توثيق برنامج/نشاط عام</span>
-      </div>
-      <div class="text-gray-400 text-xl">❮</div>
-    </div>
-  </a>
-
-  <!-- 3 الغياب اليومي -->
-  <a href="https://forms.gle/PjuFud5vbnu98CDd8" class="block transition-transform duration-200 hover:scale-105 active:scale-95">
-    <div class="rounded-3xl p-5 flex justify-between items-center h-20 bg-[#111] border border-white/10">
-      <div class="flex items-center gap-3 text-lg font-semibold text-gray-200">
-        <span class="text-2xl">📘</span>
-        <span>توثيق الغياب اليومي للطلاب (خلال دقيقة)</span>
-      </div>
-      <div class="text-gray-400 text-xl">❮</div>
-    </div>
-  </a>
-
-  <!-- 4 شهادات شكر -->
-  <a href="https://forms.gle/eJorHaZWR7NBiHyB6" class="block transition-transform duration-200 hover:scale-105 active:scale-95">
-    <div class="rounded-3xl p-5 flex justify-between items-center h-20 bg-[#111] border border-white/10">
-      <div class="flex items-center gap-3 text-lg font-semibold text-gray-200">
-        <span class="text-2xl">🎖️</span>
-        <span>توثيق شهادات شكر</span>
-      </div>
-      <div class="text-gray-400 text-xl">❮</div>
-    </div>
-  </a>
-
-  <!-- 5 عرض المستندات PDF -->
-  <a href="https://drive.google.com/drive/folders/1RsW3tlCBlRRVB4IVOa3w-NcKcGHudMHt"
-     class="block sm:col-span-2 mx-auto transition-transform duration-200 hover:scale-105 active:scale-95">
-    <div class="rounded-3xl p-5 flex justify-between items-center h-20 bg-[#111] border border-white/10 w-full max-w-xl mx-auto">
-      <div class="flex items-center gap-3 text-lg font-semibold text-gray-200">
-        <span class="text-2xl">📁</span>
-        <span>عرض المستندات المولدة الخاصة بالغياب اليومي (PDF)</span>
-      </div>
-      <div class="text-gray-400 text-xl">❮</div>
-    </div>
-  </a>
-
-</div>
-
-<!-- واتساب -->
-<a href="https://wa.me/966537131170" class="fixed bottom-6 left-6 rounded-full text-black font-bold px-6 py-3 shadow-lg"
-   style="background:linear-gradient(135deg,#cda34b,#b8872f);">
-💬 تواصل واتساب
-</a>
-
+<body style="font-family:Tahoma,Arial,sans-serif;text-align:center;padding:60px 20px;color:#073b3d">
+  <p>انتقلت منصة التوثيق الذكي إلى رابطها الجديد.</p>
+  <p><a href="https://edutechdevsa.github.io/Tawtheeq-Edu/">الدخول إلى المنصة</a></p>
 </body>
 </html>
